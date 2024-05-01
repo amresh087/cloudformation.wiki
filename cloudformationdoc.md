@@ -14,6 +14,22 @@ open terminal in vs code fire below command
 ![image](https://github.com/amresh087/cloudformation/assets/14867564/6fa2e3c6-fe0a-4a92-b9e7-55ab43978a69)
 
 
+Open cloud formation service in aws console
+
+
+![image](https://github.com/amresh087/cloudformation/assets/14867564/d9a2e15e-cc12-4f6d-ab8c-c64fa48c7d5e)
+
+
+Create stack then upload templet
+
+![image](https://github.com/amresh087/cloudformation/assets/14867564/21ae6b4f-01de-4410-8de5-1363acd03f23)
+
+
+
+
+
+
+
 
 
 
