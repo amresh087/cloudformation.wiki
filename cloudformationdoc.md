@@ -16,7 +16,7 @@ open terminal in vs code fire below command
 
 Open cloud formation service in aws console
 
-### Note while you are uploading CloudFormation templet then make sure you are selected correct Availability Zone otherwise will get 400 error
+**Note while you are uploading CloudFormation templet then make sure you are selected correct Availability Zone otherwise will get 400 error**
 
 
 ![image](https://github.com/amresh087/cloudformation/assets/14867564/d9a2e15e-cc12-4f6d-ab8c-c64fa48c7d5e)
