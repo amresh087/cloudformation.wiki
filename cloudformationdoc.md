@@ -1,12 +1,12 @@
-First we need to install vs code
+### First we need to install vs code
 
-In vs code we need to install CloudFormation Lint extension  
+### In vs code we need to install CloudFormation Lint extension  
 
 ![image](https://github.com/amresh087/cloudformation/assets/14867564/1c68d8fa-22d6-463b-8100-1f8e8fe82cd7)
 
-Next we need to install cfn-lint plugin before that we need to install python in your system then 
+### Next we need to install cfn-lint plugin before that we need to install python in your system then 
 
-open terminal in vs code fire below command
+### open terminal in vs code fire below command
 
        pip install cfn-lint
 
@@ -14,7 +14,7 @@ open terminal in vs code fire below command
 ![image](https://github.com/amresh087/cloudformation/assets/14867564/6fa2e3c6-fe0a-4a92-b9e7-55ab43978a69)
 
 
-Open cloud formation service in aws console
+### Open cloud formation service in aws console
 
 **Note while you are uploading CloudFormation templet then make sure you are selected correct Availability Zone otherwise will get 400 error**
 
@@ -22,7 +22,7 @@ Open cloud formation service in aws console
 ![image](https://github.com/amresh087/cloudformation/assets/14867564/d9a2e15e-cc12-4f6d-ab8c-c64fa48c7d5e)
 
 
-Create stack then upload templet
+### Create stack then upload templet
 
 ![image](https://github.com/amresh087/cloudformation/assets/14867564/21ae6b4f-01de-4410-8de5-1363acd03f23)
 
