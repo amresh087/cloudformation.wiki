@@ -29,17 +29,5 @@
 ### you can update templet with existing created stack
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
+![image](https://github.com/amresh087/cloudformation/assets/14867564/e4634ebb-5411-423a-8ad1-2637acd3c954)
 
