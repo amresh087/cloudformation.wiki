@@ -26,6 +26,12 @@ Create stack then upload templet
 
 ![image](https://github.com/amresh087/cloudformation/assets/14867564/21ae6b4f-01de-4410-8de5-1363acd03f23)
 
+### you can update templet with existing created stack
+
+
+
+
+
 
 
 
