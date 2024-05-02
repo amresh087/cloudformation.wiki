@@ -33,4 +33,5 @@
 ![image](https://github.com/amresh087/cloudformation/assets/14867564/405638d0-a584-4185-a147-25d742117f15)
 
 
+## Note : when you delete cloud formation stack then it will automatic delete all resource 
 
