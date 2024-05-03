@@ -62,5 +62,11 @@ Let us verify then first upload some file in s3 bucket then try to delete cloud 
 
 <img width="486" alt="image" src="https://github.com/amresh087/cloudformation/assets/14867564/655711fe-82b6-471d-b183-0190ba21ec7a">
 
+<img width="438" alt="image" src="https://github.com/amresh087/cloudformation/assets/14867564/1f14491f-233a-4fa0-8113-da691a8e7b2d">
+
+<img width="500" alt="image" src="https://github.com/amresh087/cloudformation/assets/14867564/92dc2aa5-e4a5-4fe6-bfac-5ddab6fbfa02">
+
+
+
 
 
