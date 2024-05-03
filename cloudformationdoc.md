@@ -39,3 +39,7 @@
 
 ## Note : when you delete cloud formation stack then it will automatic delete all resource 
 
+
+### Create s3 by using cloud formation templet
+
+
