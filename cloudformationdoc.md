@@ -49,4 +49,7 @@
 
 ### Delete s3 by using cloud formation templet but make sure bucket should be Empty
 
+Let us verify then first upload some file in s3 bucket then try to delete cloud formation stack
+
+![image](https://github.com/amresh087/cloudformation/assets/14867564/b1ca2a1e-c7c6-45cb-b361-9b4942d1d969)
 
