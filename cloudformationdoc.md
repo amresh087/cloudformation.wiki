@@ -56,3 +56,7 @@ Let us verify then first upload some file in s3 bucket then try to delete cloud 
 ### Create a template using a visual builder
 
 ![image](https://github.com/amresh087/cloudformation/assets/14867564/e9b24df0-5514-4307-a955-33c6ba97c86e)
+
+### What is parameter
+
+
