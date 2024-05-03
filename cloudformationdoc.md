@@ -53,3 +53,6 @@ Let us verify then first upload some file in s3 bucket then try to delete cloud 
 
 ![image](https://github.com/amresh087/cloudformation/assets/14867564/b1ca2a1e-c7c6-45cb-b361-9b4942d1d969)
 
+### Create a template using a visual builder
+
+![image](https://github.com/amresh087/cloudformation/assets/14867564/e9b24df0-5514-4307-a955-33c6ba97c86e)
