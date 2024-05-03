@@ -39,7 +39,14 @@
 
 ## Note : when you delete cloud formation stack then it will automatic delete all resource 
 
-
 ### Create s3 by using cloud formation templet
+
+![image](https://github.com/amresh087/cloudformation/assets/14867564/93bdb983-cb8a-48c7-92bb-3b51d1796088)
+
+### Update s3 by using cloud formation templet for Access Control
+
+![image](https://github.com/amresh087/cloudformation/assets/14867564/e367fa43-cc18-4d57-ae12-ca92b3d71758)
+
+### Delete s3 by using cloud formation templet but make sure bucket should be Empty
 
 
