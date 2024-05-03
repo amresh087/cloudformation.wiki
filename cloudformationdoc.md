@@ -60,3 +60,7 @@ Let us verify then first upload some file in s3 bucket then try to delete cloud 
 ### What is parameter
 
 
+<img width="486" alt="image" src="https://github.com/amresh087/cloudformation/assets/14867564/655711fe-82b6-471d-b183-0190ba21ec7a">
+
+
+
